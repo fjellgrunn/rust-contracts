@@ -1,0 +1,96 @@
+{
+  "format": "fjell.contract/1",
+  "domain": "Cup",
+  "version": 1,
+  "checks": [
+    {
+      "name": "score",
+      "from": "appearance",
+      "op": "sum",
+      "columns": [
+        "^.$pk",
+        "@registration.^.^.$pk"
+      ],
+      "expected": [
+        [
+          "m42",
+          "harbor",
+          2
+        ],
+        [
+          "m42",
+          "summit",
+          1
+        ]
+      ],
+      "value": "goals"
+    },
+    {
+      "name": "scorers",
+      "from": "appearance",
+      "op": "rows",
+      "columns": [
+        "$pk",
+        "@registration.@player.name",
+        "@registration.^.^.$pk",
+        "goals"
+      ],
+      "expected": [
+        [
+          0,
+          "Mina Solberg",
+          "harbor",
+          1
+        ],
+        [
+          1,
+          "Jon Dahl",
+          "harbor",
+          0
+        ],
+        [
+          2,
+          "Liv Fosse",
+          "harbor",
+          1
+        ],
+        [
+          3,
+          "Eli Nord",
+          "summit",
+          1
+        ],
+        [
+          4,
+          "Ola Vik",
+          "summit",
+          0
+        ],
+        [
+          5,
+          "Ida Lund",
+          "summit",
+          0
+        ]
+      ]
+    },
+    {
+      "name": "lineup",
+      "from": "appearance",
+      "op": "count",
+      "columns": [
+        "@registration.^.^.$pk"
+      ],
+      "expected": [
+        [
+          "harbor",
+          3
+        ],
+        [
+          "summit",
+          3
+        ]
+      ]
+    }
+  ]
+}

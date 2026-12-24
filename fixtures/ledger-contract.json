@@ -1,0 +1,60 @@
+{
+  "format": "fjell.contract/1",
+  "domain": "Ledger",
+  "version": 1,
+  "checks": [
+    {
+      "name": "balances",
+      "from": "entry",
+      "op": "sum",
+      "columns": [
+        "^.^.$pk",
+        "currency"
+      ],
+      "expected": [
+        [
+          "acct-7",
+          "USD",
+          -3550
+        ]
+      ],
+      "value": "amountMinor"
+    },
+    {
+      "name": "postings",
+      "from": "entry",
+      "op": "rows",
+      "columns": [
+        "$pk",
+        "^.$pk",
+        "@merchant.name",
+        "amountMinor"
+      ],
+      "expected": [
+        [
+          0,
+          "2026-11",
+          "North Pier Books",
+          -1250
+        ],
+        [
+          1,
+          "2026-11",
+          "North Pier Books",
+          -2300
+        ]
+      ]
+    },
+    {
+      "name": "entries",
+      "from": "entry",
+      "op": "count",
+      "columns": [],
+      "expected": [
+        [
+          2
+        ]
+      ]
+    }
+  ]
+}

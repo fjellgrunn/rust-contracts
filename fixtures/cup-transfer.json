@@ -1,0 +1,871 @@
+[
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "team",
+      "pk": "harbor"
+    },
+    "name": "Harbor FC"
+  },
+  {
+    "division": "Open",
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "season",
+      "loc": [
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ],
+      "pk": "2026"
+    }
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p7"
+    },
+    "name": "Mina Solberg"
+  },
+  {
+    "end": "2026-07-01T12:00:00.000Z",
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-07-01T12:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ],
+      "pk": 0
+    },
+    "position": "Forward",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p7"
+        }
+      }
+    },
+    "shirt": 7,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p8"
+    },
+    "name": "Jon Dahl"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ],
+      "pk": 1
+    },
+    "position": "Keeper",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p8"
+        }
+      }
+    },
+    "shirt": 1,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p9"
+    },
+    "name": "Liv Fosse"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ],
+      "pk": 2
+    },
+    "position": "Midfield",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p9"
+        }
+      }
+    },
+    "shirt": 9,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p10"
+    },
+    "name": "Runa Berg"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "harbor"
+        }
+      ],
+      "pk": 3
+    },
+    "position": "Defender",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p10"
+        }
+      }
+    },
+    "shirt": 4,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "team",
+      "pk": "summit"
+    },
+    "name": "Summit FC"
+  },
+  {
+    "division": "Open",
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "season",
+      "loc": [
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": "2026"
+    }
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p11"
+    },
+    "name": "Eli Nord"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": 0
+    },
+    "position": "Forward",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p11"
+        }
+      }
+    },
+    "shirt": 7,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p12"
+    },
+    "name": "Ola Vik"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": 1
+    },
+    "position": "Keeper",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p12"
+        }
+      }
+    },
+    "shirt": 1,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p13"
+    },
+    "name": "Ida Lund"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": 2
+    },
+    "position": "Midfield",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p13"
+        }
+      }
+    },
+    "shirt": 10,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "player",
+      "pk": "p14"
+    },
+    "name": "Max Foss"
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-04-01T09:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-04-01T09:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": 3
+    },
+    "position": "Defender",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p14"
+        }
+      }
+    },
+    "shirt": 4,
+    "start": "2026-04-01T09:00:00.000Z"
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "match",
+      "pk": "m42"
+    },
+    "kickoff": "2026-06-14T14:00:00.000Z",
+    "refs": {
+      "away": {
+        "key": {
+          "kt": "team",
+          "pk": "summit"
+        }
+      },
+      "home": {
+        "key": {
+          "kt": "team",
+          "pk": "harbor"
+        }
+      }
+    }
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 1,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 0
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ],
+          "pk": 0
+        }
+      }
+    },
+    "shirt": 7
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 0,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 1
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ],
+          "pk": 1
+        }
+      }
+    },
+    "shirt": 1
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 1,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 2
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "harbor"
+            }
+          ],
+          "pk": 2
+        }
+      }
+    },
+    "shirt": 9
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 1,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 3
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ],
+          "pk": 0
+        }
+      }
+    },
+    "shirt": 7
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 0,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 4
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ],
+          "pk": 1
+        }
+      }
+    },
+    "shirt": 1
+  },
+  {
+    "events": {
+      "created": {
+        "at": "2026-06-14T14:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-06-14T14:00:00.000Z"
+      }
+    },
+    "goals": 0,
+    "key": {
+      "kt": "appearance",
+      "loc": [
+        {
+          "kt": "match",
+          "lk": "m42"
+        }
+      ],
+      "pk": 5
+    },
+    "refs": {
+      "registration": {
+        "key": {
+          "kt": "registration",
+          "loc": [
+            {
+              "kt": "season",
+              "lk": "2026"
+            },
+            {
+              "kt": "team",
+              "lk": "summit"
+            }
+          ],
+          "pk": 2
+        }
+      }
+    },
+    "shirt": 10
+  },
+  {
+    "end": null,
+    "events": {
+      "created": {
+        "at": "2026-07-01T12:00:00.000Z"
+      },
+      "deleted": {
+        "at": null
+      },
+      "updated": {
+        "at": "2026-07-01T12:00:00.000Z"
+      }
+    },
+    "key": {
+      "kt": "registration",
+      "loc": [
+        {
+          "kt": "season",
+          "lk": "2026"
+        },
+        {
+          "kt": "team",
+          "lk": "summit"
+        }
+      ],
+      "pk": 4
+    },
+    "position": "Forward",
+    "refs": {
+      "player": {
+        "key": {
+          "kt": "player",
+          "pk": "p7"
+        }
+      }
+    },
+    "shirt": 12,
+    "start": "2026-07-01T12:00:00.000Z"
+  }
+]

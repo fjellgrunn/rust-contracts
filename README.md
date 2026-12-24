@@ -5,7 +5,7 @@ Test the business answers independently of a full snapshot comparison. Each
 implementation evaluates the same declarations and can check answers obtained
 from a different system, including SQL and a live application query.
 
-**Source preview** · [Specification](https://github.com/fjellgrunn/specification) · [Conformance](https://github.com/fjellgrunn/conformance) · [Playbook](docs/playbooks.md) · [Agent guide](AGENTS.md) · [TypeScript](https://github.com/fjellgrunn/contracts) · [Python](https://github.com/fjellgrunn/python-contracts)
+**Source release 0.1.0** · [Specification](https://github.com/fjellgrunn/specification) · [Conformance](https://github.com/fjellgrunn/conformance) · [Playbook](docs/playbooks.md) · [Agent guide](AGENTS.md) · [TypeScript](https://github.com/fjellgrunn/contracts) · [Python](https://github.com/fjellgrunn/python-contracts)
 
 ## Run locally
 

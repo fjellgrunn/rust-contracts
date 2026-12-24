@@ -84,3 +84,34 @@ fn overflows_and_paths() {
         assert_eq!(facts(&d, &json!([]), &c), Err(Error::Contract));
     }
 }
+
+#[test]
+fn portable_order_and_integral_answers() {
+    let d = domain(&read("ledger")).unwrap();
+    let mut rows = read("ledger-items");
+    let contract = read("ledger-contract");
+    rows[2]["key"]["pk"] = json!(-0.0);
+    rows[2]["amountMinor"] = json!(-1250.0);
+    let got = facts(&d, &rows, &contract).unwrap();
+    assert_eq!(got["postings"][0][0], json!(0));
+    assert_eq!(got["postings"][0][3], json!(-1250));
+    assert_eq!(verify(&d, &contract, &got).unwrap()["ok"], true);
+    assert_eq!(
+        compare(&d, &rows, &read("ledger-items")).unwrap()["ok"],
+        true
+    );
+    for row in rows.as_array_mut().unwrap() {
+        if row["key"]["kt"] == "entry" {
+            row["category"] = if row["key"]["pk"].as_f64() == Some(0.) {
+                json!("🚲")
+            } else {
+                json!("\u{e000}")
+            };
+        }
+    }
+    let order = json!([["\u{e000}", -2300], ["🚲", -1250]]);
+    let rule = json!({"domain":"Ledger","format":"fjell.contract/1","version":1,"checks":[{"name":"groups","op":"sum","from":"entry","columns":["category"],"value":"amountMinor","expected":order}]});
+    assert_eq!(facts(&d, &rows, &rule).unwrap()["groups"], order);
+    rows.as_array_mut().unwrap().reverse();
+    assert_eq!(facts(&d, &rows, &rule).unwrap()["groups"], order);
+}

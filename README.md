@@ -1,4 +1,10 @@
+[![Fjell Contracts · Rust. Check the answers an API returns.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/rust-contracts.jpg)](https://getfjell.com/contracts.html?language=rust)
+
+[Field guide](https://getfjell.com/contracts.html?language=rust) · [Diagram](https://getfjell.com/diagrams.html?language=rust#flow-contracts) · [Connections](https://getfjell.com/architecture.html?language=rust#part-contracts) · [Playbook](https://github.com/fjellgrunn/rust-contracts/blob/29e077dc209815fc82cbfc419e72d031237885a2/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell Contracts · Rust
+
+> Protect an application answer during a migration. Keep the number of rows fixed, change a join and check whether the winning team changes.
 
 A transfer can preserve every record and still change the answer to “Who won?”.
 Test the business answers independently of a full snapshot comparison. Each

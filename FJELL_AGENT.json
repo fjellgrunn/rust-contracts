@@ -1,0 +1,63 @@
+{
+  "format": "fjell.agent/1",
+  "id": "rust-contracts",
+  "title": "Answer checks",
+  "role": "contracts",
+  "language": "rust",
+  "distribution": {
+    "name": "fjell-contracts",
+    "channel": "source",
+    "version": "0.1.0",
+    "entry": "AGENTS.md"
+  },
+  "decision": {
+    "when": "Two representations can agree on counts while associating a record with a different owner. Compare the answers the product actually depends on.",
+    "skip": "An isolated serialization round trip may need just a codec test. Add a contract when a second implementation answers the same business question.",
+    "boundary": "Agreement on a selected set of facts only covers those facts. Add a separate question for each decision that could harm a user."
+  },
+  "integration": {
+    "surface": [
+      "facts",
+      "verify",
+      "audit",
+      "compare"
+    ],
+    "approach": "Normalize inputs through the declared profile. Keep typed errors from comparison and audit separate from a mismatching answer. Introduce an equal-total credit error to test the comparison.",
+    "discovery": "Use Cargo.lock and cargo metadata to locate the selected crate source. Check the Git revision and active features, including transitive features."
+  },
+  "exercise": {
+    "task": "Extract facts from one approved fixture. Compare the identifiers and amounts returned by an independent query with the reference answers.",
+    "accept": "Amounts, membership and ownership agree for the same scope and observation time, including the zero identifier.",
+    "reject": "Deliberately join to the current owner rather than the owner at the event. Keep the grand total constant and demonstrate a failed comparison.",
+    "report": "Return one matching answer, one counterexample with an equal total and the first differing fact."
+  },
+  "evidence": {
+    "repository": "https://github.com/fjellgrunn/rust-contracts",
+    "revision": "29e077dc209815fc82cbfc419e72d031237885a2",
+    "referenceVersion": "0.1.0",
+    "path": "tests/contracts.rs",
+    "sha256": "b147b6e5975a673c95188cdb333cf56df23326ec0c6f82fda29cc225e824a29f",
+    "url": "https://github.com/fjellgrunn/rust-contracts/blob/29e077dc209815fc82cbfc419e72d031237885a2/tests/contracts.rs",
+    "requirements": "Use Rust 1.89+ and the checked lockfile. Inspect feature flags and ignored cases. Test optional drivers independently.",
+    "sourceCommands": [
+      "cargo test --locked --test contracts"
+    ]
+  },
+  "related": [
+    "rust-schema",
+    "rust-time",
+    "rust-bridge"
+  ],
+  "reading": {
+    "integration": "agent/use.md",
+    "test": "agent/verify.md",
+    "workflow": "agent/SKILL.md",
+    "api": "agent/api.md"
+  },
+  "permissions": {
+    "instructions": "advisory",
+    "externalWrites": false,
+    "productionData": false,
+    "exampleData": "synthetic"
+  }
+}
